@@ -277,16 +277,16 @@ def parse_arguments():
 Exemples d'utilisation :
   
   # Analyse basique
-  python -m src.cli.main --input reviews.json
+  python -m src.cli.main --input data/input/reviews.json
   
   # Avec analyseur spécifique
-  python -m src.cli.main --input reviews.json --analyzer transformer
+  python -m src.cli.main --input data/input/reviews.json --analyzer transformer
   
   # Mode silencieux
-  python -m src.cli.main --input reviews.json --quiet
+  python -m src.cli.main --input data/input/reviews.json --quiet
   
   # Avec logs debug
-  python -m src.cli.main --input reviews.json --log-level DEBUG
+  python -m src.cli.main --input data/input/reviews.json --log-level DEBUG
         """
     )
     
