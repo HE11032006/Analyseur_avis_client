@@ -1,0 +1,17 @@
+[
+    {
+      "review_id": "1",
+      "review_text": "Excellent produit! Je recommande vivement.",
+      "rating": 5
+    },
+    {
+      "review_id": "2",
+      "review_text": "Produit moyen, rien d'exceptionnel.",
+      "rating": 3
+    },
+    {
+      "review_id": "3",
+      "review_text": "Très déçu, qualité médiocre.",
+      "rating": 1
+    }
+  ]

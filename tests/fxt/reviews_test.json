@@ -1,0 +1,35 @@
+[
+    {
+      "review_id": "1",
+      "review_text": "Excellent produit! Je suis très satisfait de mon achat. La qualité est au rendez-vous et la livraison a été rapide.",
+      "rating": 5,
+      "author": "Jean Dupont",
+      "date": "2025-10-15"
+    },
+    {
+      "review_id": "2",
+      "review_text": "Produit moyen. Rien d'exceptionnel mais fait le job.",
+      "rating": 3
+    },
+    {
+      "review_id": "3",
+      "review_text": "Très déçu! Le produit est arrivé endommagé et le service client ne répond pas. Je ne recommande pas du tout.",
+      "rating": 1,
+      "author": "Marie Martin"
+    },
+    {
+      "review_id": "4",
+      "review_text": "Rapport qualité-prix imbattable. Correspond parfaitement à la description.",
+      "rating": 4
+    },
+    {
+      "review_id": "5",
+      "review_text": "Bon produit mais livraison un peu longue. Sinon rien à redire sur la qualité.",
+      "rating": 4,
+      "verified_purchase": true
+    },
+    {
+      "review_id": "5",
+      "review_text": "Bon produit mais livraison un peu longue. Sinon rien à redire sur la qualité."
+    }
+  ]

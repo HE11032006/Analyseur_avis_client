@@ -1,0 +1,56 @@
+#Pour l'analyse des sentiments, des bibliothèques Python sont déjà contruites comme les transformers,
+#creer une IA from scrach pendra plus de deux semaines 
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+six==1.17.0
+pluggy==1.6.0
+coverage==7.11.0
+iniconfig==2.3.0 #normalement téléchargeable avec le modèle transformers mais des fois il y a des problèmes
+
+# Bibliothèques pour les modèles de langage pré-entraînés
+transformers==4.35.2
+tokenizers==0.15.0
+safetensors==0.4.1
+sentencepiece==0.1.99 # Pour CamemBERT
+accelerate==0.25.0
+huggingface_hub==0.35.3 
+protobuf>=3.20,<5
+
+# Pour la détection de language (anglais ou francais)
+langdetect==1.0.9
+
+# Une aide au cas ou les transformers auront des défault
+vaderSentiment==3.3.2
+nltk==3.8.1
+
+# Bibliothèques pour le nettoyage et la visualisation de donnée
+pandas==2.1.4
+numpy==1.26.2
+
+# Pour le web (serveur Flask)
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+
+# Pour la configuration d'n parseur yaml
+PyYAML==6.0.1
+python-dotenv==1.0.0
+
+# Pour les test unitaires
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-asyncio==0.21.1
+
+# Vérifie la qualité du code
+flake8==6.1.0 #détecte les bugs
+black==23.12.1 #formate le code 
+pylint==3.0.3 #détecte les bugs
+
+# Pour le traitement de la mémoire et le temps
+tqdm==4.66.1  # montre la progression des analyses
+psutil==5.9.6  # Evite les crash par manque de mémoire
+
+# Utilities
+colorama==0.4.6  # rend les logs d'IA plus lisibles

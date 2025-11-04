@@ -1,0 +1,130 @@
+# ===================================================
+# SENTIMENT MOTEUR CONFIGURATION
+# ===================================================
+
+app:
+  name: "Analysis Sentiment Engine"
+  version: "1.0.0"
+  author: "HOUESSOU Euloge"
+  
+# Sentiment Analysis Configuration
+sentiment:
+  # Fonction primaire: transformer, vader, hybrid
+  primary_analyzer: "transformer"
+  
+  # Fallback analyzer if primary fails
+  fallback_analyzer: "vader"
+  
+  # Classification thresholds (positif, negatif, neutre)
+  # Ex : Score >= 0.05 → POSITIF
+  thresholds:
+    positive: 0.25    # Score >= 0.05 → POSITIF
+    negative: -0.25   # Score <= -0.05 → NÉGATIF
+    # Entre les deux → NEUTRE
+  
+  # Confidence thresholds
+  confidence:
+    high: 0.85       # > 85% → Haute confiance
+    medium: 0.55     # 55-85% → Confiance moyenne
+    low: 0.35     # < 55% → Faible confiance
+
+# Transformer Models Configuration
+transformers:
+  # French model (CamemBERT)
+  french:
+    model_name: "cmarkea/distilcamembert-base-sentiment" 
+    max_length: 512
+    truncation: true
+    padding: true
+    device: "cpu"  # cpu ou cuda
+    
+  # English model (DistilBERT)
+  english:
+    model_name: "distilbert-base-uncased-finetuned-sst-2-english"
+    max_length: 512
+    truncation: true
+    padding: true
+    device: "cpu"
+    
+  # Performance settings
+  performance:
+    batch_size: 8
+    use_cache: true
+    cache_size: 100  # Cache 100 dernières prédictions
+    low_memory_mode: false  # true si RAM < 8GB (dans notre cas false parce que j'ai 16gb)
+
+# Language Detection
+language:
+  supported: ["fr", "en"]
+  default: "fr"
+  confidence_threshold: 0.7  # Minimum pour accepter la détection
+
+# Data Processing
+data:
+  input:
+    formats: ["json", "csv"]
+    encoding: "utf-8"
+    fallback_encodings: ["utf-8", "latin-1", "cp1252", "iso-8859-1"]
+    
+  validation:
+    min_text_length: 3      # Minimum 3 caractères
+    max_text_length: 5000   # Maximum 5000 caractères
+    required_fields: ["review_id", "review_text"]
+    
+  cleaning:
+    remove_urls: true
+    remove_emails: true
+    remove_extra_spaces: true
+    lowercase: false  # Garder la casse pour Transformers
+
+# Output Configuration
+output:
+  csv:
+    encoding: "utf-8-sig"  # UTF-8 with BOM (Excel-friendly)
+    delimiter: ","
+    
+  json:
+    indent: 2
+    ensure_ascii: false
+    
+  summary:
+    format: "json"  # json ou txt
+    include_stats: true
+    include_distribution: true
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  files:
+    main: "logs/sentiment_engine.log"
+    errors: "logs/errors.log"
+    
+  rotation:
+    max_bytes: 10485760  # 10MB
+    backup_count: 5
+    
+  console:
+    enabled: true
+    colored: true
+
+# Web Interface Configuration
+web:
+  host: "127.0.0.1"
+  port: 5000
+  debug: true
+  
+  cors:
+    enabled: true
+    origins: ["http://localhost:5000"]
+    
+  upload:
+    max_file_size: 10485760  # 10MB
+    allowed_extensions: [".json", ".csv"]
+
+# Performance & Optimization
+performance:
+  enable_progress_bar: true
+  show_memory_usage: true
+  max_workers: 4  # Pour traitement parallèle (futur)

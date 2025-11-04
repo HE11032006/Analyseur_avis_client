@@ -1,0 +1,181 @@
+{
+    "reviews": [
+        {
+            "review_id": 1,
+            "review_text": "Le produit est excellent, je le recommande vivement !"
+        },
+        {
+            "review_id": 2,
+            "review_text": "Très déçu par la qualité, ça ne correspond pas à la description."
+        },
+        {
+            "review_id": 3,
+            "review_text": "Livraison rapide et service client très sympathique."
+        },
+        {
+            "review_id": 4,
+            "review_text": "Le produit est arrivé abîmé, je suis très mécontent."
+        },
+        {
+            "review_id": 5,
+            "review_text": "Super expérience, je suis entièrement satisfait de mon achat."
+        },
+        {
+            "review_id": 6,
+            "review_text": "Le service client n'a pas répondu à mes emails, vraiment frustrant."
+        },
+        {
+            "review_id": 7,
+            "review_text": "Très bon rapport qualité-prix, je rachèterai sans hésiter."
+        },
+        {
+            "review_id": 8,
+            "review_text": "Le produit est inefficace et ne fonctionne pas du tout comme annoncé."
+        },
+        {
+            "review_id": 9,
+            "review_text": "J'adore ce produit, il a dépassé mes attentes."
+        },
+        {
+            "review_id": 10,
+            "review_text": "Je regrette cet achat, c'était une perte d'argent."
+        },
+        {
+            "review_id": 11,
+            "review_text": "Excellent service, équipe très professionnelle."
+        },
+        {
+            "review_id": 12,
+            "review_text": "Produit médiocre, la qualité laisse à désirer."
+        },
+        {
+            "review_id": 13,
+            "review_text": "Très satisfait de la livraison rapide et soignée."
+        },
+        {
+            "review_id": 14,
+            "review_text": "Le packaging était endommagé, très mauvaise impression."
+        },
+        {
+            "review_id": 15,
+            "review_text": "Le produit fonctionne parfaitement, je recommande sans hésiter."
+        },
+        {
+            "review_id": 16,
+            "review_text": "Je n'ai jamais été aussi déçu par un achat en ligne."
+        },
+        {
+            "review_id": 17,
+            "review_text": "Service impeccable et livraison dans les délais annoncés."
+        },
+        {
+            "review_id": 18,
+            "review_text": "Le produit est de mauvaise qualité, il s'est cassé au premier usage."
+        },
+        {
+            "review_id": 19,
+            "review_text": "J'adore ce magasin, le personnel est très accueillant."
+        },
+        {
+            "review_id": 20,
+            "review_text": "Expérience catastrophique, je ne reviendrai jamais."
+        },
+        {
+            "review_id": 21,
+            "review_text": "Très bon produit, conforme à la description et facile à utiliser."
+        },
+        {
+            "review_id": 22,
+            "review_text": "Mauvaise expérience, le produit ne fonctionne pas correctement."
+        },
+        {
+            "review_id": 23,
+            "review_text": "Le support client a été très réactif et efficace."
+        },
+        {
+            "review_id": 24,
+            "review_text": "Déçu par la lenteur de la livraison, ça a pris beaucoup trop de temps."
+        },
+        {
+            "review_id": 25,
+            "review_text": "Produit magnifique, je suis vraiment satisfait de mon achat."
+        },
+        {
+            "review_id": 26,
+            "review_text": "Le produit est fragile, il ne durera pas longtemps."
+        },
+        {
+            "review_id": 27,
+            "review_text": "Très bonne expérience d'achat, je recommande ce vendeur."
+        },
+        {
+            "review_id": 28,
+            "review_text": "Je n'ai jamais reçu ma commande, service décevant."
+        },
+        {
+            "review_id": 29,
+            "review_text": "Le produit est parfait et fonctionne exactement comme attendu."
+        },
+        {
+            "review_id": 30,
+            "review_text": "Produit inutilisable, vraiment une grosse déception."
+        },
+        {
+            "review_id": 31,
+            "review_text": "Pas bien, pas mauvais aussi."
+        },
+        {
+            "review_id": 32,
+            "review_text": "J'ai bien aimé, mais c'est arrivé tard."
+        },
+        {
+            "review_id": 33,
+            "review_text": "Rien de bien extraordinaire."
+        },
+        {
+            "review_id": 34,
+            "review_text": "Je suis ni content du produit, ni enervé."
+        },
+        {
+            "review_id": 35,
+            "review_text": "C'est pas mal."
+        },
+        {
+            "review_id": 36,
+            "review_text": "C'est pas trop mal."
+        },
+        {
+            "review_id": 37,
+            "review_text": "C'est très bien, c'est aussi très mauvais."
+        },
+        {
+            "review_id": 38,
+            "review_text": "Je suis pas déçu."
+        },
+        {
+            "review_id": 39,
+            "review_text": "Rien de bon mais bien."
+        },
+        {
+            "review_id": 40,
+            "review_text": "Malgrés l'arrivée en retard, c'est un bon produit."
+        },
+        {
+            "review_id": 41,
+            "review_text": "En vrai, j'adore le produit mais cette fois-ci, c'était mauvais"
+        },
+        {
+            "review_id": 42,
+            "review_text": "Que de la merde"
+        },
+        {
+            "review_id": 43,
+            "review_text": "C'est bien!"
+        },
+        {
+            "review_id": 44,
+            "review_text": "Rien à redire."
+        }
+    ]
+}
+
